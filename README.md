@@ -22,7 +22,6 @@ settings:
   theme: bright pink terminal with teal text and cursor (girlminal)
 
 contact:
-  github: "here"
   email: "firstname(dot)lastname(at)gmail"
   website: "<a href="https://theaenache.com">theaenache.com</a>"
 </pre>

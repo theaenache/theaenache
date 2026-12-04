@@ -21,9 +21,6 @@ stack:
 settings:
   theme: bright pink terminal with teal text and cursor (girlminal)
 
-dependencies:
-  - curiosity
-
 contact:
   github: "here"
   email: "firstname(dot)lastname(at)gmail"

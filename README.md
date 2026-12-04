@@ -3,7 +3,7 @@
 
 user:
   name: thea l. enache
-  role: student, researcher, volunteer
+  roles: student, researcher, volunteer
   location: sd, ca
   pronouns: she/her/hers
 

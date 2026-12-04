@@ -26,7 +26,7 @@ dependencies:
   - curiosity
 
 contact:
-  github: "you made it!"
+  github: "here"
   email: "firstname(dot)lastname(at)gmail"
   website: "<a href="https://theaenache.com">theaenache.com</a>"
 </pre>

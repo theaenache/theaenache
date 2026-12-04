@@ -20,7 +20,6 @@ stack:
 
 settings:
   theme: bright pink terminal with teal text and cursor (girlminal)
-  caffeinated: 62%
 
 dependencies:
   - curiosity

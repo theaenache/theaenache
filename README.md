@@ -10,7 +10,7 @@ user:
 status:
   currently_working_at: [<a href="https://divhealthai.org/">Northwell Health (DHAI/NDSL)</a>, <a href="https://ivprc.sdsu.edu/">SDSU-IV PRC</a>, <a href="https://www.proactivefqhc.org/">PFQHC</a>]
   currently_volunteering_at: [<a href="https://www.instagram.com/borderlandsreliefcollective/">BRC</a>, <a href="https://www.borderangels.org/">BA</a>]
-  open_to: [cool ideas, jobs that are not evil :D]
+  open_to: [collaboration, cool ideas, jobs that are not evil :D]
 
 stack:
   languages: [Python, R, Java, JavaScript, C++, Haskell, HTML, CSS]
